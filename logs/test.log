@@ -1,0 +1,8 @@
+2026-12-13 15:08:46 INFO  [DownloadUploadTest] Opening URL
+2026-12-13 15:08:57 INFO  [DownloadUploadTest] PASSED: validateDownloadButtonTest
+2026-12-13 15:08:58 INFO  [DownloadUploadTest] Trace saved: traces/validateDownloadButtonTest.zip
+2026-12-13 15:08:59 INFO  [DownloadUploadTest] Browser closed
+2026-12-13 15:09:01 INFO  [DownloadUploadTest] Opening URL
+2026-12-13 15:09:12 INFO  [DownloadUploadTest] PASSED: validateUploadFileTest
+2026-12-13 15:09:13 INFO  [DownloadUploadTest] Trace saved: traces/validateUploadFileTest.zip
+2026-12-13 15:09:13 INFO  [DownloadUploadTest] Browser closed
